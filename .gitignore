@@ -1,0 +1,23 @@
+# local & temp
+.tmp/
+*.log
+launcher.log
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+Thumbs.db
+
+# build outputs (keep source only)
+*.exe
+dist/
+out/
+frames/
+
+# secrets
+*.env
+.env.*
+*.key
+*.pem
+id_rsa*
+id_ed25519*

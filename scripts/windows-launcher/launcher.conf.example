@@ -1,0 +1,14 @@
+# launcher.conf -- read from the same folder as the launcher exe.
+# Comments start with #. Keys: title, port_start, port_end, root, hub, menu.
+# (Chinese values are fine in UTF-8; the launcher reads this file as UTF-8.)
+title=My 3D Gallery
+port_start=64000
+port_end=64020
+# Site root, resolved relative to the exe folder.
+root=..
+# Gallery / hub page, relative to the site root (leading slash optional).
+hub=/launcher/hub.html
+# Tray menu entries: label|path (path is relative to the site root). Repeatable.
+menu=Open Gallery|/launcher/hub.html
+menu=Scene A|/scenes/a/index.html
+menu=Scene B|/scenes/b/index.html

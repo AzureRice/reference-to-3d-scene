@@ -1,0 +1,73 @@
+{
+  "title": "我的 3D 场景馆",
+  "kicker": "LOCAL SHOWCASE · THREE.JS & BLENDER",
+  "tagline": "每个场景都是独立的、真实三维的、可复现的——点开一张卡片进去看看。",
+  "status": "本地启动器运行中 · 关闭本页不会停止服务，可从托盘图标再次打开",
+  "sections": [
+    {
+      "title": "实时场景",
+      "subtitle": "THREE DYNAMIC SCENES",
+      "kind": "cards",
+      "columns": 3,
+      "cards": [
+        {
+          "badge": "01 · WINDMILLS",
+          "title": "风车暮色",
+          "subtitle": "Windmills at Dusk",
+          "desc": "参考插画重建的荷兰风车群：三层云、麦田、平面镜像水面与可交互的黄昏入夜。",
+          "href": "scenes/windmills/index.html",
+          "cover": "covers/windmills.jpg",
+          "tags": ["手绘水彩", "平面镜倒影", "昼夜切换", "动态粒子"]
+        },
+        {
+          "badge": "02 · STILL LIFE",
+          "title": "打字机静物",
+          "subtitle": "You Only Live Once",
+          "desc": "青绿打字机、旧纸与花束：真实 QWERTY 键帽、卷纸文字、可输入与翻日历。",
+          "href": "scenes/still-life/index.html",
+          "cover": "covers/still-life.jpg",
+          "tags": ["手绘墨线", "toon 平涂", "键盘互动", "本地存档"]
+        },
+        {
+          "badge": "03 · STARRY SKY",
+          "title": "星夜航迹",
+          "subtitle": "Starry Sky Flight",
+          "desc": "墨线云海与深蓝夜空，纸飞机破云而出，尾迹沿直线爬升并自行淡尽。",
+          "href": "scenes/starry-sky/index.html",
+          "cover": "covers/starry-sky.jpg",
+          "tags": ["程序化云海", "墨线描边", "流星互动"]
+        }
+      ]
+    },
+    {
+      "title": "成片",
+      "subtitle": "A LETTER FROM DUSK TO DAWN",
+      "kind": "film",
+      "film": {
+        "title": "海上余晖",
+        "subtitle": "Afterglow Over the Sea",
+        "desc": "从日落后最红的余晖，到月光、星夜，再到清晨的日出——一首实时三维海景短片的示例占位。",
+        "video": "films/sea-afterglow.mp4",
+        "poster": "covers/sea-afterglow.jpg",
+        "buttons": [
+          {"label": "720p · 轻量版", "href": "films/sea-afterglow_720p.mp4"},
+          {"label": "1080p · 收藏版", "href": "films/sea-afterglow_1080p.mp4"}
+        ],
+        "note": "可直接发送给朋友；本地播放可拖动进度条。"
+      }
+    },
+    {
+      "title": "更多实时场景",
+      "subtitle": "MORE LIVE SCENES",
+      "kind": "links",
+      "columns": 3,
+      "cards": [
+        {"title": "海上余晖 · 网页版", "subtitle": "Live", "desc": "真实 HDRI 天空与实时海面，可拖动进度条并播放配乐。", "href": "scenes/sea-afterglow/index.html"},
+        {"title": "落日湖", "subtitle": "Oil Painting", "desc": "油画落日实时化：云、水与飞鸟。", "href": "scenes/sunset-lake/index.html"},
+        {"title": "教堂 · 极光", "subtitle": "Reykjavik", "desc": "冰岛教堂与极光的三维夜景。", "href": "scenes/church/index.html"}
+      ]
+    }
+  ],
+  "note": "使用提示：卡片封面 16:9；作品入口均为相对路径；视频 MP4 用 H.264 yuv420p 且 faststart。把各作品目录放进 scenes/ 后，双击 launcher 图标即可一键进入本页。",
+  "footer": "参考驱动的 3D 场景工作流 · 全部内容由程序生成、离线可运行"
+}
